@@ -1,0 +1,451 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+:root {
+  --orange: orange;
+  --orange-op: hsla(39, 100%, 50%, 0.2);
+  --font-color: var(--orange);
+  --background-color: var(--orange-op);
+}
+
+body {
+  width: 80%;
+  min-height: 100vh;
+  margin: auto;
+  position: relative;
+}
+
+/** header start ===================================== */
+header {
+  width: 100%;
+  height: 10vh;
+  display: flex;
+
+  justify-content: space-between;
+  position: relative;
+}
+
+header .fa-bars {
+  display: none;
+}
+
+header,
+nav,
+nav .profile {
+  align-items: center;
+}
+nav {
+  width: 85%;
+  display: flex;
+
+  justify-content: space-between;
+}
+
+nav ul {
+  width: 40%;
+  list-style: none;
+  text-decoration: none;
+
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav ul li a {
+  color: #8b8d92;
+  text-decoration: none;
+}
+nav ul li:hover a {
+  color: #3e3e3e;
+  text-decoration: none;
+}
+
+nav .profile {
+  display: flex;
+
+  gap: 15px;
+}
+
+nav .profile img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border: 1px solid #8b8d92;
+  border-radius: 50%;
+  object-position: 0 0;
+}
+nav .profile i,
+nav .profile img {
+  cursor: pointer;
+}
+
+/*! header end ===================================== */
+hr {
+  margin-bottom: 8vh;
+}
+/** section start ===================================== */
+
+section,
+section .images-box,
+section .images-box .buttons,
+section .info-n-pay,
+section .info-n-pay .pay h3 p,
+section .info-n-pay .pay .pay-btn .quantity {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+section {
+  width: 90%;
+  height: calc(100vh - 10vh - 8.2vh);
+  margin: auto;
+}
+
+section .images-box {
+  width: 40%;
+  height: 100%;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+section .images-box img {
+  width: 100%;
+  height: 70%;
+  object-fit: cover;
+}
+
+section .images-box .buttons {
+  width: 100%;
+  justify-content: space-between;
+}
+section .images-box .buttons button {
+  width: 20%;
+  aspect-ratio: 1/ 1;
+  border: none;
+}
+section .images-box .buttons button:hover {
+  border: 1px solid #eee;
+}
+
+section .images-box .buttons button:nth-child(1),
+section .images-box .buttons button:nth-child(2),
+section .images-box .buttons button:nth-child(3),
+section .images-box .buttons button:nth-child(4) {
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: 50% 50%;
+}
+
+section .images-box .buttons button:nth-child(1) {
+  background-image: url("./images/main6.jpg");
+}
+
+section .images-box .buttons button:nth-child(2) {
+  background-image: url("./images/main4.jpg");
+}
+
+section .images-box .buttons button:nth-child(3) {
+  background-image: url("./images/main8.jpg");
+}
+
+section .images-box .buttons button:nth-child(4) {
+  background-image: url("./images/main3.jpg");
+}
+
+section .info-n-pay {
+  width: 40%;
+  height: 100%;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+section .info-n-pay .info {
+  width: 100%;
+  height: 45%;
+  margin-top: 80px;
+}
+
+section .info-n-pay .info p:nth-child(1) {
+  color: var(--font-color);
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+section .info-n-pay .info p:nth-child(3) {
+  color: #8b8d92;
+  font-size: 14px;
+}
+
+section .info-n-pay .info h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+section .info-n-pay .info p {
+  line-height: 20px;
+}
+
+section .info-n-pay .pay {
+  width: 100%;
+  height: 20%;
+}
+
+section .info-n-pay .pay h3 {
+  display: flex;
+  align-items: center;
+}
+
+section .info-n-pay .pay h3 p {
+  width: 45px;
+  height: 30px;
+  margin-left: 10px;
+  border-radius: 5px;
+  color: var(--font-color);
+  background: var(--background-color);
+  justify-content: center;
+}
+section .info-n-pay .pay p:nth-child(2) {
+  color: #8b8d92;
+  text-decoration: line-through;
+}
+
+section .info-n-pay .pay .pay-btn {
+  height: 45%;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+section .info-n-pay .pay .pay-btn .quantity {
+  padding: 5px;
+  background: #eee;
+  justify-content: center;
+  flex: 1;
+}
+
+section .info-n-pay .pay .pay-btn .quantity button {
+  font-size: 15px;
+  flex: 0.25;
+  color: var(--font-color);
+  font-weight: bold;
+  height: fit-content;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+section .info-n-pay .pay .pay-btn .quantity,
+section .info-n-pay .pay .pay-btn button {
+  height: 80%;
+  border-radius: 10px;
+  border: none;
+}
+
+section .info-n-pay .pay .pay-btn .quantity p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  text-decoration: none;
+  flex: 1;
+}
+
+section .info-n-pay .pay .pay-btn button {
+  background: var(--font-color);
+  color: #fff;
+  flex: 2;
+  cursor: pointer;
+}
+
+/*! section end ===================================== */
+
+/** media queires start ===================================== */
+
+@media (width < 1024px) {
+  section {
+    justify-content: space-between;
+  }
+
+  section .info-n-pay,
+  section .images-box {
+    width: 45%;
+  }
+  section .info-n-pay .info {
+    height: 40%;
+  }
+
+  section .info-n-pay .info p:nth-child(3) {
+    font-size: 13px;
+  }
+  section .info-n-pay .info h1 {
+    margin-bottom: 15px;
+    font-size: 30px;
+  }
+  nav ul {
+    width: 50%;
+  }
+
+  nav {
+    width: 80%;
+  }
+}
+
+@media (width < 768px) {
+  body {
+    width: 90%;
+  }
+
+  section .info-n-pay,
+  section .images-box {
+    width: 47%;
+  }
+
+  section .images-box {
+    height: 70%;
+  }
+
+  section .info-n-pay .info p:nth-child(1) {
+    font-size: 10px;
+    margin-bottom: 5px;
+  }
+
+  section .info-n-pay .info h1 {
+    margin-bottom: 10px;
+    font-size: 25px;
+  }
+
+  section .info-n-pay .info p:nth-child(3) {
+    font-size: 11px;
+  }
+  nav ul {
+    width: 60%;
+    font-size: 12px;
+  }
+
+  nav {
+    width: 77%;
+  }
+}
+
+@media (width < 425px) {
+  section {
+    width: 100%;
+    margin: 0;
+  }
+
+  section .info-n-pay .info {
+    margin-top: 60px;
+  }
+
+  section .info-n-pay .pay .pay-btn .quantity button {
+    font-size: 10px;
+  }
+
+  section .info-n-pay .pay h3 p {
+    width: 30px;
+    height: 20px;
+    font-size: 13px;
+  }
+}
+
+@media (width < 375px) {
+  body {
+    width: 98%;
+  }
+
+  section .info-n-pay .info h1 {
+    font-size: 20px;
+  }
+
+  section .info-n-pay .pay .pay-btn button {
+    font-size: 12px;
+  }
+
+  section .info-n-pay .pay h3 p {
+    width: 30px;
+    height: 20px;
+    font-size: 13px;
+  }
+}
+
+@media (width < 580px) {
+  header h1 {
+    margin-left: 10px;
+  }
+
+  header .fa-bars {
+    display: block;
+  }
+
+  nav {
+    justify-content: flex-end;
+  }
+
+  nav ul {
+    width: fit-content;
+    padding: 5px;
+    background: #000;
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    line-height: 20px;
+  }
+
+  nav ul.show {
+    display: block;
+  }
+
+  nav ul li:hover a {
+    color: #eee;
+  }
+}
+
+.img-zoom {
+  display: none;
+  width: 50%;
+  aspect-ratio: 1 / 1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1001;
+}
+
+.img-zoom img {
+  width: 100%;
+  aspect-ratio: 1/ 1;
+  object-fit: cover;
+  object-position: 0 0;
+}
+
+.blur {
+  display: none;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background: #00000052;
+  backdrop-filter: blur(5px);
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.blur button {
+  font-size: 40px;
+  color: #fff;
+  border: none;
+  background: none;
+  cursor: pointer;
+  position: absolute;
+  top: 3%;
+  right: 3%;
+}

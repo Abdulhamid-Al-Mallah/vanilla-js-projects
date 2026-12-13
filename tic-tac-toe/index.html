@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="Style/style.css" />
+    <script src="Script/script.js" defer></script>
+    <title>X-O</title>
+  </head>
+
+  <body>
+    <!--* player select box start-->
+    <div id="buttons" class="player-select-box on">
+      <h2>Tic Tac Toe</h2>
+      <hr />
+      <p>Select Wich You Want To Be ?</p>
+      <button id="x" class="player-x">Player (X)</button>
+      <button id="o" class="player-o">Player (O)</button>
+    </div>
+    <!--! player select box end-->
+
+    <!--* play board box start-->
+    <div id="playBoard" class="play-board">
+      <!--* details box start-->
+      <div id="details" class="details">
+        <span>X's Turn</span>
+        <span>O's Turn</span>
+        <div class="slider"></div>
+      </div>
+      <!--! details box end-->
+
+      <!--* play area start-->
+      <div id="playArea" class="play-area">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+      <!--! play area end-->
+    </div>
+    <!--! play board box end-->
+
+    <!--* result box start-->
+    <div id="resultBox" class="result-box">
+      <p>Player (<span>X</span>) Won!</p>
+      <button>Play Again !</button>
+    </div>
+
+    <div id="noWinner" class="no-winner">
+      <p>No Winner!</p>
+      <button>Play Again !</button>
+    </div>
+    <!--! result box end-->
+  </body>
+</html>

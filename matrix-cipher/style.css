@@ -1,0 +1,228 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #1d2b64, #3a1c71);
+    color: #222;
+}
+
+header{
+    max-width: 1000px;
+    margin: 0 auto 25px;
+    text-align: center;
+    color: #fff;
+}
+
+h1{
+    font-size: 36px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.sub{
+    color: #d6d9ff;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.parent{
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+}
+
+.card{
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgb(0 0 0 / 25%);
+}
+
+form {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #3a1c71;
+}
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus{
+    border-color: #6c5ce7;
+}
+
+.output {
+    margin-top: 15px;
+    min-height: 120px;
+    max-height: 220px;
+    overflow-y: auto;
+    background: #f4f4fb;
+    border-radius: 8px;
+    padding: 12px;
+    font-family: "Courier New", monospace;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    word-break: break-all;
+    white-space: pre-wrap;
+    color: #3a1c71;
+}
+
+.output.text{
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 0;
+    unicode-bidi: plaintext;
+}
+
+.output:empty::before{
+    content: attr(data-empty);
+    color: #aaa;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    font-size: 15px;
+    letter-spacing: 0;
+}
+
+.actions{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+button{
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #6c5ce7;
+    color: #fff;
+    transition: transform 0.15s, background 0.15s;
+}
+
+button:hover{
+    background: #5a4bd6;
+}
+
+button:active{
+    transform: scale(0.97);
+}
+
+button.light{
+    background: #ecebfd;
+    color: #3a1c71;
+}
+
+button.light:hover{
+    background: #dcdafc;
+}
+
+.matrix-box{
+    max-width: 1000px;
+    margin: 20px auto 0;
+}
+
+summary{
+    cursor: pointer;
+    font-weight: bold;
+    color: #3a1c71;
+}
+
+.example{
+    margin: 15px 0;
+    font-size: 15px;
+}
+
+code{
+    background: #f4f4fb;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+}
+
+.table-wrap{
+    overflow-x: auto;
+}
+
+table{
+    border-collapse: collapse;
+    margin: auto;
+}
+
+th, td{
+    width: 38px;
+    height: 34px;
+    text-align: center;
+    border: 1px solid #e3e3f3;
+    font-size: 16px;
+}
+
+th{
+    background: #ecebfd;
+    color: #3a1c71;
+    font-size: 13px;
+}
+
+td.hit{
+    background: #6c5ce7;
+    color: #fff;
+    font-weight: bold;
+}
+
+.toast{
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%, 20px);
+    background: #222;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.toast.show{
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+@media (max-width: 750px){
+    .parent{
+        flex-direction: column;
+    }
+
+    form{
+        width: 100%;
+    }
+
+    h1{
+        font-size: 28px;
+    }
+}

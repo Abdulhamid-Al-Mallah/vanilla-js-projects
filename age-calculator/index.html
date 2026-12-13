@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="script.js" defer></script>
+    <title>Age Calclator</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="parent">
+        <div class="input-container" data-input-container>
+          <div class="input">
+            <p>DAY</p>
+            <input type="text" placeholder="DD" maxlength="2" data-input="day"/>
+            <span></span>
+          </div>
+          <div class="input">
+            <p>MONTH</p>
+            <input type="text" placeholder="MM" maxlength="2" data-input="month" />
+            <span></span>
+          </div>
+          <div class="input">
+            <p>YEAR</p>
+            <input type="text" placeholder="YYYY" maxlength="4" data-input="year"/>
+            <span></span>
+          </div>
+        </div>
+        <div class="line">
+          <hr />
+          <button type="submit" data-submit-btn><span></span></button>
+        </div>
+        <div class="result" data-result>
+          <h1><span>_ _</span> Years</h1>
+          <h1><span>_ _</span> Months</h1>
+          <h1><span>_ _</span> Days</h1>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  width: auto;
+  padding: 10px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/** button container start*/
+
+.button-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.button-container button {
+  width: 80px;
+  height: 40px;
+  background: #62cffb;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  font-weight: bold;
+  color: #fff;
+}
+
+.button-container button:hover {
+  background: #4cc2f1;
+  transform: scale(1.03);
+}
+
+/*! button container end*/
+
+/** meal container start*/
+
+section {
+  width: 800px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+section h1 {
+  margin-bottom: 10px;
+}
+
+.text-side {
+  width: 59%;
+}
+
+.text-side h2 {
+  margin-bottom: 15px;
+}
+
+.text-side p {
+  font-size: 15px;
+}
+
+.meal img {
+  width: 300px;
+  height: 250px;
+  margin-bottom: 10px;
+}
+
+.info p {
+  margin-bottom: 10px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.info span {
+  font-size: 13px;
+  font-weight: normal;
+}
+
+ul {
+  list-style-type: circle;
+  list-style-position: inside;
+}
+
+ul li {
+  font-size: 14px;
+}
+
+/*! meal container end*/
+
+/** video frame container start*/
+
+.iframe-box {
+  width: 500px;
+  height: 300px;
+  margin: 0;
+}
+
+.iframe-box iframe {
+  margin-top: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+/*! video frame container end */
+
+@media (280px <= width <= 600px) {
+  .img-side .info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .img-side .info p {
+    font-size: 11px;
+  }
+  .img-side .info p span {
+    font-size: 10px;
+    word-wrap: break-word;
+  }
+
+  #ingredient {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  #ingredient h1 {
+    font-size: 15px;
+  }
+
+  #ingredient ul li {
+    font-size: 9px;
+  }
+
+  .text-side h2 {
+    margin: 30px 0;
+    text-align: center;
+  }
+
+  section {
+    width: auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .iframe-box h1,
+  .text-side h2 {
+    text-align: center;
+    font-size: 15px;
+  }
+
+  .iframe-box {
+    margin: auto;
+    width: 300px;
+    height: 200px;
+  }
+}
+
+@media (600px < width < 1000px) {
+  section {
+    width: auto;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+  }
+}

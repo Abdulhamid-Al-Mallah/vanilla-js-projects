@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+  --font-color: #fff;
+  --one-color: #060047;
+  --two-color: #B3005E;
+  --three-color: #E90064;
+  --four-color: #FF5F9E;
+  --font-color-op: hsl(0, 0%, 100%, 0.3);
+  --dark-color-op: hsla(0, 0%, 0%, 0.1);
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  padding: 50px 15px;
+  background: linear-gradient(
+    120deg,
+    var(--one-color),
+    var(--two-color),
+    var(--three-color),
+    var(--four-color)
+  );
+  background-size: 400% 400%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  animation: gradient 60s linear infinite;
+}
+
+@keyframes gradient {
+  0%, 100%{
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+
+}
+
+.container {
+  width: 600px;
+  max-width: 100%;
+  padding: 25px;
+  border-radius: 15px;
+  background: var(--dark-color-op);
+  box-shadow: 0 10px 30px hsla(0, 0%, 0%, 0.25);
+}
+
+h1 {
+  color: var(--font-color);
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+form {
+  width: 100%;
+  min-height: 50px;
+  display: flex;
+  gap: 8px;
+}
+
+input {
+  flex: 1;
+  font-size: 20px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: box-shadow 0.3s ease;
+}
+
+input:focus {
+  box-shadow: 0 0 0 3px var(--four-color);
+}
+
+button {
+  width: 50px;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  user-select: none;
+  border-radius: 10px;
+}
+
+form button {
+  font-size: 32px;
+  background-color: var(--font-color);
+  color: var(--one-color);
+}
+
+form button:hover {
+  background-color: var(--one-color);
+  color: var(--font-color);
+}
+
+input,
+button {
+  min-height: 50px;
+  border: none;
+  outline: transparent;
+}
+
+.toolbar {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--font-color);
+}
+
+select {
+  padding: 6px 10px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  outline: transparent;
+  cursor: pointer;
+  color: var(--one-color);
+}
+
+.todo {
+  margin-top: 12px;
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  animation: show 0.3s ease;
+}
+
+@keyframes show {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+.todo button {
+  width: 45px;
+  min-height: 45px;
+  font-size: 18px;
+  background-color: var(--one-color);
+  color: var(--font-color);
+}
+
+.todo button:hover {
+  background-color: var(--font-color);
+  color: var(--one-color);
+}
+
+.todo button.delete:hover {
+  background-color: var(--three-color);
+  color: var(--font-color);
+}
+
+.todo p {
+  min-height: 45px;
+  padding: 10px 15px;
+  font-size: 18px;
+  flex: 1;
+  border-radius: 10px;
+  background: var(--font-color-op);
+  color: var(--font-color);
+  overflow-wrap: anywhere;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.todo.done > *:not(button) {
+  opacity: 0.7;
+  background: var(--dark-color-op);
+  text-decoration-line: line-through;
+}
+
+.todo.done button.check {
+  background-color: var(--four-color);
+}
+
+.empty {
+  margin-top: 25px;
+  text-align: center;
+  color: var(--font-color);
+  opacity: 0.7;
+}
+
+@media (max-width: 500px) {
+  .container {
+    padding: 15px;
+  }
+
+  input {
+    font-size: 17px;
+  }
+}

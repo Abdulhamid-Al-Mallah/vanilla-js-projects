@@ -1,0 +1,83 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 15px;
+}
+
+body {
+  background: rgb(32, 32, 32)
+}
+
+.main-container {
+  background: #fff;
+  width: 25%;
+  padding: 2.5%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 4%;
+  border: 3px solid greenyellow;
+}
+
+.input-container {
+  width: 100%;
+  height: 60px;
+  margin-bottom: 20px;
+}
+.input-container p {
+  height: 31%;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: start;
+}
+
+.input-container input {
+  width: 100%;
+  height: 69%;
+  background: rgb(239 239 239);
+  border: 3px solid rgb(0, 0, 0);
+  outline: none;
+  font-size: 20px;
+}
+
+
+button {
+  margin-top: 20px;
+  height: 40px;
+  width: 100%;
+  background: greenyellow;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+
+.error {
+  animation: shake 0.1s linear 10;
+  
+}
+
+@keyframes shake {
+  0%{
+    transform: translateX(0);
+  }
+  25%{
+    transform: translateX(-2px);
+  }
+  50%{
+    transform: translateX(0);
+  }
+  75%{
+    transform: translateX(2px);
+  }
+  100%{
+    transform: translateX(0);
+  }
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slot Machine</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <script src="JS/script.js" defer></script>
+  </head>
+  <body>
+    <div class="machine">
+      <h1>Slot Machine</h1>
+
+      <div class="balance-box">
+        <p id="balance">Your Balance is: 0$</p>
+      </div>
+
+      <div class="box">
+        <label for="prompt">Deposit</label>
+        <div class="row">
+          <input id="prompt" type="text" placeholder="Enter A Deposit Amount" />
+          <button id="depositButton" class="small">Add</button>
+        </div>
+        <p id="inputParagraph" class="prompt">please enter only numbers !!!</p>
+      </div>
+
+      <div class="box">
+        <label for="numberOfLines">Lines (1-3)</label>
+        <input
+          id="numberOfLines"
+          type="text"
+          placeholder="Enter the number of lines" />
+        <p id="linesParagraph" class="number-of-lines">
+          please enter numbers between (1-3) !!!
+        </p>
+      </div>
+
+      <div class="box">
+        <label for="betPerLine">Bet per line</label>
+        <input id="betPerLine" type="text" placeholder="Enter the bet per line" />
+        <p id="betParagraph" class="bet-per-line">
+          please enter only numbers !!!
+        </p>
+      </div>
+
+      <div id="eleContainer" class="container">
+        <div class="ele">A</div>
+        <div class="ele">A</div>
+        <div class="ele">A</div>
+        <div class="ele">B</div>
+        <div class="ele">B</div>
+        <div class="ele">B</div>
+        <div class="ele">C</div>
+        <div class="ele">C</div>
+        <div class="ele">C</div>
+      </div>
+
+      <p id="message" class="message">Add a deposit to start playing</p>
+      <button id="FunctionRun">Spin</button>
+
+      <p class="rules">A = x5 &nbsp;·&nbsp; B = x4 &nbsp;·&nbsp; C = x3 &nbsp;·&nbsp; D = x2</p>
+    </div>
+  </body>
+</html>

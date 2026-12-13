@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Matrix Cipher</title>
+  </head>
+  <body>
+    <header>
+      <h1>Matrix Cipher</h1>
+      <p class="sub">
+        Every character becomes two groups of dots: its <b>row</b> and its <b>column</b> in the matrix below.
+        Works with English, Arabic, numbers and symbols.
+      </p>
+    </header>
+
+    <div class="parent">
+      <form class="convert card" onsubmit="return false">
+        <label for="convertInput">Convert To Code</label>
+        <input id="convertInput" type="text" placeholder="Type a message... e.g. Hello" autocomplete="off" data-convert/>
+        <p class="output" data-convert-output data-empty="The code will appear here"></p>
+        <div class="actions">
+          <button type="button" data-copy-code>Copy code</button>
+          <button type="button" class="light" data-send-code>Try reading it &rarr;</button>
+        </div>
+      </form>
+
+      <form class="read card" onsubmit="return false">
+        <label for="readInput">Read Code</label>
+        <input id="readInput" type="text" placeholder="Paste a code... e.g. . .. ... ." autocomplete="off" data-read/>
+        <p class="output text" data-read-output data-empty="The message will appear here"></p>
+        <div class="actions">
+          <button type="button" data-copy-text>Copy message</button>
+          <button type="button" class="light" data-clear>Clear all</button>
+        </div>
+      </form>
+    </div>
+
+    <details class="card matrix-box">
+      <summary>How it works: show the matrix</summary>
+      <p class="example">Example: <b>H</b> is in row 2, column 7 &rarr; <code>.. .......</code> &nbsp;·&nbsp; the letters you type are highlighted in the table</p>
+      <div class="table-wrap">
+        <table data-matrix></table>
+      </div>
+    </details>
+
+    <div class="toast" data-toast>Copied!</div>
+  </body>
+</html>

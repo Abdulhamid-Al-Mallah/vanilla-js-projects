@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="./CSS/index.css">
+</head>
+
+<body>
+  <div class="page-container">
+    <div class="main-container">
+      <div class="input-container">
+        <input id="amountInput" type="text" placeholder="Amount" inputmode="decimal">
+        <div class="select">
+          <span>From:</span>
+          <select id="from">
+            <option value="USD">USD</option>
+          </select>
+        </div>
+        <div class="select">
+          <span class="to">To:</span>
+          <select id="to">
+            <option value="TRY">TRY</option>
+          </select>
+        </div>
+      </div>
+      <div class="output-conainer">
+        <h1 id="title">Loading rates...</h1>
+        <br>
+        <p id="oneDollar"></p>
+        <br>
+        <h3 id="totalAmount">Total Amount:</h3>
+        <p id="updated" class="updated"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./JS/list.js"></script>
+  <script src="./JS/script.js"></script>
+</body>
+
+</html>
